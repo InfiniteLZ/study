@@ -1,0 +1,11 @@
+# Compiled programs have no file extension (hello_world, app, a.out),
+# so ignore every file without a dot, then let source files back in.
+*
+!*/
+!*.*
+!Makefile
+
+# Build leftovers that do have a dot
+*.o
+*.out
+.cache/
