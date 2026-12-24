@@ -17,12 +17,12 @@ int main() {
     std::cout << "Both " << val1 << " and " << val2 << " are equal\n";
   }
 
-  double difference = (val1 * 1.0) / (val2 * 1.0);
+  double quotient = (val1 * 1.0) / (val2 * 1.0);
 
   std::cout << val1 << " + " << val2 << " = " << val1 + val2 << '\n';
   std::cout << val1 << " - " << val2 << " = " << val1 - val2 << '\n';
   std::cout << val1 << " * " << val2 << " = " << val1 * val2 << '\n';
-  std::cout << val1 << " / " << val2 << " = " << difference << '\n';
-  std::cout << "Ratio of " << val1 << " to " << val2 << " = "
-            << difference * 100 << "%\n";
+  std::cout << val1 << " / " << val2 << " = " << quotient << '\n';
+  std::cout << "Ratio of " << val1 << " to " << val2 << " = " << quotient * 100
+            << "%\n";
 }
